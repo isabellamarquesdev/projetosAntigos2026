@@ -1,0 +1,143 @@
+
+a:hover {
+    color: rgb(132, 0, 255);
+    background-color: rgb(202, 165, 237);
+    font-size: 16px;
+}
+
+    button:active {
+        background-color: rgb(36, 156, 18)
+    }
+
+
+input:focus {
+    outline: 2px solid rgb(193, 128, 254)
+}
+
+
+input:checked {
+    accent-color: green;
+}
+
+
+li:first-child {
+    color: rgb(81, 44, 204)
+}
+
+li:nth-child(even) {
+    background-color: #d8baf5
+}
+
+li:nth-child(odd) {
+    background-color: rgb(250, 233, 255)
+}
+
+
+input:required {
+    border: 2px solid rgb(237, 197, 255)
+}
+
+input[type="email"]:invalid:not(:placeholder-shown) {
+    border: 2px solid rgb(255, 0, 0)
+}
+
+.caixa {
+    background-color: rgb(88, 70, 180);
+    width: 120px;
+    text-align: center;
+    color: white;
+    border-radius: 5px;
+
+    animation: mover 2s infinite alternate;
+}
+
+@keyframes mover {
+    from {
+        transform: translate(0);
+    }
+
+    to {
+        transform: translateX(100px);
+    }
+}
+
+.palco{
+    position: relative;
+    width:200px;
+    height:150px;
+    margin-top:20px;
+    border-bottom: 2px solid rgb(252, 248, 248);
+    background-color: aliceblue;
+}
+
+.bola{
+    position: absolute;
+    bottom:0;
+    left:80px;
+    width:40px;
+    height:40px;
+    background-color: rgb(93, 0, 255);
+    border-radius:50%;
+    animation: quicar 1s infinite;
+}
+
+
+@keyframes quicar{
+    0%, 100%{
+        transform:translateY(0) scaleX(1.2) scaleY(0.8);
+    }
+
+    50%{
+        transform: translateY(-100px) scaleX(0.8) scaleY(1.2);
+    }
+
+}
+
+.sistema{
+    position: relative;
+    width:250px;
+    height: 260px;
+    margin:30px;
+    background-color: rgb(1, 4, 35);
+}
+
+.sol{
+    position:absolute;
+    top:106px;
+    left:106px;
+    background-color:rgb(247, 255, 4);
+    width:48px;
+    height: 48px;
+    border-radius:50%;
+}
+
+.orbita{
+    position: absolute;
+    top:30px;
+    left:30px;
+    width:200px;
+    height:200px;
+    border:1px solid gray;
+    border-radius:50%;
+    animation: orbitar 5s linear infinite;
+}
+
+.planeta{
+    position:absolute;
+    top: -12px;
+    left: 88px;
+    width:24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: rgb(12, 147, 14);
+}
+
+.sistema:hover .orbita{
+    animation-play-state: paused;
+}
+
+@keyframes orbitar{
+    to{
+        transform: rotate(360deg)
+    }
+}

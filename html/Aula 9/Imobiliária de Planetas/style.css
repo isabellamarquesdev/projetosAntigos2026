@@ -1,0 +1,269 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0a032e;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
+header {
+    background-color: #1c0f44;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 45px;
+    margin-bottom: 5px;
+}
+
+header p {
+    margin: 5px;
+    color: #c9d2ff;
+}
+
+
+nav {
+    background-color: #26024e;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #8fa8ff;
+}
+
+
+section {
+    padding: 70px 10%;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+section > p {
+    color: #c9d2ff;
+}
+
+
+.destaque {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.destaque article {
+    flex: 1;
+}
+
+.destaque img {
+    width: 45%;
+    max-width: 500px;
+    border-radius: 20px;
+}
+
+.destaque h2 {
+    font-size: 38px;
+}
+
+.destaque p {
+    color: #d9ddf5;
+}
+
+.etiqueta {
+    color: #9caeff !important;
+    font-weight: bold;
+}
+
+
+
+
+#planetas {
+    background-color: #111735;
+}
+
+.planetas {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #1b2247;
+    padding: 25px;
+    border-radius: 15px;
+    flex: 1;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 24px;
+    color: #ffffff;
+}
+
+.card p {
+    color: #d9ddf5;
+}
+
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 15px;
+}
+
+
+.etapas {
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.etapas article {
+    background-color: #151b3d;
+    padding: 25px;
+    border-radius: 15px;
+    
+}
+
+.etapas h3 {
+    color: #aab8ff;
+}
+
+.cards-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+#depoimentos {
+    background-color: #111735;
+}
+
+.depoimento {
+    background-color: #1b2247;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+}
+
+.depoimento h3 {
+    color: #aab8ff;
+}
+
+blockquote {
+    margin: 10px 0 0;
+    color: #d9ddf5;
+    font-style: italic;
+}
+
+
+#contato {
+    text-align: center;
+}
+
+.contato {
+    background-color: #151b3d;
+    padding: 50px 20px;
+    border-radius: 20px;
+}
+
+.contato p {
+    color: #d9ddf5;
+}
+
+aside {
+    background-color: #080c1c;
+    padding: 40px 10%;
+    color: #c9d2ff;
+}
+
+aside h2 {
+    color: white;
+}
+
+
+footer {
+    background-color: #1c0f44;
+    text-align: center;
+    padding: 25px;
+    color: #9da5c7;
+}
+
+
+@media (max-width: 768px) {
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .destaque {
+        flex-direction: column;
+    }
+
+    .destaque img {
+        width: 100%;
+    }
+
+    .planetas {
+        flex-direction: column;
+    }
+
+    .etapas {
+        flex-direction: column;
+    }
+    .cards-container {
+        flex-direction: column;
+    }
+
+}
+@keyframes flutuar {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.destaque img {
+    width: 45%;
+    max-width: 500px;
+    border-radius: 20px;
+    animation: flutuar 3s ease-in-out infinite;
+}

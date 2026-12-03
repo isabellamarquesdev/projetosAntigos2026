@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site Responsivo</title>
+
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: #000000;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        header{
+            background-color: #152a75;
+            color: white;
+            text-align: center;
+            padding: 5vh 5%;
+        }
+
+         
+
+        nav a {
+            color: rgb(253, 254, 255);
+            text-decoration: none;
+        }
+
+        main{
+            width: 90%;
+            margin:30px auto;
+
+        }
+
+        img{
+            max-width: 100%;
+            height: 70vh;
+            margin: 15px 0px;
+
+        }
+
+        .destaque{
+            background-color: rgb(25, 11, 82);
+            color: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .cards{
+            display:flex;
+            gap:20px;
+        }
+        .card{
+            width:33%;
+            min-height:25vh;
+            
+            background-color: #161d44;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        footer{
+            background-color: #070F2B ;
+            color: white;
+            text-align: center;
+            padding: 4vh 5%;
+            font-size: 25px;
+        }
+
+        /* celular */
+        @media (max-width: 600px){
+            nav{
+                flex-direction:column;
+                text-align: center;
+            }
+            .cards{
+                flex-direction:column;
+            }
+
+            .card{
+                width:100%;
+
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Minhas series favoritas</h1>
+        <p>Series mais xuxus, muito legais e que vale a pena assistir </p>
+    </header>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Sobre</a>
+        <a href="#">Projetos</a>
+        <a href="#">Contatos</a>
+    </nav>
+
+    <main>
+        <section class="destaque">
+            <h2>Top 3 Series</h2>
+
+            <p> Dentre muitas series em que assisti, algumas se destacam mais, e vou compartilhar as que mais me impactou e são muito boas </p>
+        </section>
+
+        <section class="cards">
+            <div class="card">
+                <h2>Dexter</h2>
+                <img src="https://m.media-amazon.com/images/M/MV5BNTE5ZGI2N2UtYmFiMi00ZGIxLWI1ZTMtYWJkZDYxNDZiOTQwXkEyXkFqcGc@._V1_.jpg ">
+                <p> Dexter Morgan é um analista forense de padrões de sangue da polícia de Miami que esconde uma identidade secreta como serial killer de criminosos que escapam da Justiça.</p>
+            </div>
+
+            <div class="card">
+               <h2>The Office</h2> 
+               <img src="https://m.media-amazon.com/images/M/MV5BZjQwYzBlYzUtZjhhOS00ZDQ0LWE0NzAtYTk4MjgzZTNkZWEzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg ">
+               <p>Falso documentário que segue o cotidiano do politicamente-incorreto gerente Michael Scott e seus funcionários na Dunder-Mifflin, uma empresa de papel em Scranton, Pensilvânia.</p>
+
+            </div>
+
+             <div class="card">
+               <h2>Breaking Bad</h2> 
+               <img src="breakingbad.jpg">
+               <p>Walter White, um professor de química de 50 anos que descobre ter um câncer de pulmão terminal e decide fabricar metanfetamina pura para garantir o futuro financeiro de sua família.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>Meu site - 2026</footer>
+</body>
+</html>
